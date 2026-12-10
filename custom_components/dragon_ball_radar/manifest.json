@@ -1,0 +1,12 @@
+{
+  "domain": "dragon_ball_radar",
+  "name": "Dragon Ball Radar",
+  "codeowners": ["@micasadomotica"],
+  "config_flow": true,
+  "dependencies": ["esphome"],
+  "documentation": "https://github.com/micasadomotica/dragon-ball-radar-ha",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/micasadomotica/dragon-ball-radar-ha/issues",
+  "version": "0.1.0"
+}

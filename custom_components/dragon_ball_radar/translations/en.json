@@ -1,0 +1,68 @@
+{
+  "title": "Dragon Ball Radar",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dragon Ball Radar",
+        "description": "Associate the radar with its usual carrier. You can change this later.",
+        "data": {
+          "device_id": "Radar",
+          "person": "Carrier"
+        }
+      }
+    },
+    "error": {
+      "firmware_required": "Install compatible Radar firmware before adding this integration.",
+      "duplicate_tracker": "Each tracker can only occupy one slot.",
+      "invalid_person": "Select a person.",
+      "invalid_tracker": "Select a device_tracker."
+    },
+    "abort": {
+      "already_configured": "This radar is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Radar",
+        "description": "Leave unused slots empty.",
+        "data": {
+          "person": "Carrier",
+          "tracker_1": "Tracker 1",
+          "tracker_2": "Tracker 2",
+          "tracker_3": "Tracker 3",
+          "tracker_4": "Tracker 4",
+          "tracker_5": "Tracker 5"
+        }
+      }
+    },
+    "error": {
+      "firmware_required": "Install compatible Radar firmware before adding this integration.",
+      "duplicate_tracker": "Each tracker can only occupy one slot.",
+      "invalid_person": "Select a person.",
+      "invalid_tracker": "Select a device_tracker."
+    }
+  },
+  "entity": {
+    "select": {
+      "person": {
+        "name": "Carrier"
+      },
+      "tracker_1": {
+        "name": "Tracker 1"
+      },
+      "tracker_2": {
+        "name": "Tracker 2"
+      },
+      "tracker_3": {
+        "name": "Tracker 3"
+      },
+      "tracker_4": {
+        "name": "Tracker 4"
+      },
+      "tracker_5": {
+        "name": "Tracker 5"
+      }
+    }
+  }
+}

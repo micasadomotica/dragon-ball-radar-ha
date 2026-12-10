@@ -1,0 +1,68 @@
+{
+  "title": "Dragon Ball Radar",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dragon Ball Radar",
+        "description": "Asocia el radar a su portador habitual. Puedes cambiarlo después.",
+        "data": {
+          "device_id": "Radar",
+          "person": "Portador"
+        }
+      }
+    },
+    "error": {
+      "firmware_required": "Instala el firmware Radar compatible antes de añadir la integración.",
+      "duplicate_tracker": "Cada tracker debe ocupar una sola ranura.",
+      "invalid_person": "Selecciona una persona.",
+      "invalid_tracker": "Selecciona un device_tracker."
+    },
+    "abort": {
+      "already_configured": "Este radar ya está configurado."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Radar",
+        "description": "Deja vacías las ranuras que no uses.",
+        "data": {
+          "person": "Portador",
+          "tracker_1": "Tracker 1",
+          "tracker_2": "Tracker 2",
+          "tracker_3": "Tracker 3",
+          "tracker_4": "Tracker 4",
+          "tracker_5": "Tracker 5"
+        }
+      }
+    },
+    "error": {
+      "firmware_required": "Instala el firmware Radar compatible antes de añadir la integración.",
+      "duplicate_tracker": "Cada tracker debe ocupar una sola ranura.",
+      "invalid_person": "Selecciona una persona.",
+      "invalid_tracker": "Selecciona un device_tracker."
+    }
+  },
+  "entity": {
+    "select": {
+      "person": {
+        "name": "Portador"
+      },
+      "tracker_1": {
+        "name": "Tracker 1"
+      },
+      "tracker_2": {
+        "name": "Tracker 2"
+      },
+      "tracker_3": {
+        "name": "Tracker 3"
+      },
+      "tracker_4": {
+        "name": "Tracker 4"
+      },
+      "tracker_5": {
+        "name": "Tracker 5"
+      }
+    }
+  }
+}
