@@ -89,10 +89,12 @@ def runtime(monkeypatch):
               hass=hass, entry=entry, device=device, states=states, add=add_state, bridge=add_bridge, modules=modules)
 
 
-def test_six_selects_share_physical_device_and_keep_ids(runtime):
+def test_six_selects_link_physical_device_and_keep_ids(runtime):
     for key in ("person", "tracker_1", "tracker_2", "tracker_3", "tracker_4", "tracker_5"):
         entity = runtime.select.RadarSelect(runtime.coordinator, key)
         assert entity._attr_device_info["connections"] == runtime.device.connections
+        assert entity._attr_device_info["via_device_id"] == runtime.device.id
+        assert entity._attr_device_info["identifiers"] == {("dragon_ball_radar", runtime.device.id)}
         assert entity._attr_unique_id.endswith(key)
 
 

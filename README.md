@@ -9,7 +9,9 @@ y el firmware con la acción `radar_sync` y el sensor de diagnóstico `Radar API
 - Personas con trackers asociados, descubiertas automáticamente.
 - Cinco selectores opcionales de `device_tracker`, sin duplicados entre ranuras.
 - Asociación del radar a una persona durante el alta, editable después.
-- Los seis controles aparecen en el dispositivo ESPHome existente.
+- Los seis controles aparecen en una ficha de configuración enlazada al radar ESPHome.
+  HA 2026.8 y posteriores mantienen una ficha por entrada de integración;
+  compartir la identidad física no fusiona esas fichas.
 - Catálogo actualizado tras cambios, renombrados y reconexiones.
 - Pantalla Radar: nombre del portador, selección del objetivo y estado de ubicación.
 
@@ -30,7 +32,7 @@ inclusión en el catálogo público requiere una publicación y revisión poster
 3. Reiniciar HA para que descubra el componente instalado.
 4. Ajustes → Dispositivos y servicios → Añadir integración → Dragon Ball Radar.
 5. Elegir el dispositivo ESPHome y, opcionalmente, su portador.
-6. En la ficha del dispositivo, configurar Tracker 1 a Tracker 5. «Ninguno» vacía
+6. En la ficha de configuración enlazada, configurar Tracker 1 a Tracker 5. «Ninguno» vacía
    una ranura. También se pueden configurar desde las opciones de la integración.
 
 No se necesitan tokens de HA en el firmware ni cambios en `configuration.yaml`.

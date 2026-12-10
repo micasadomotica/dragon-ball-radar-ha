@@ -1,4 +1,4 @@
-"""Persistent dropdowns attached to the existing ESPHome device."""
+"""Persistent dropdowns on a configuration device linked to ESPHome."""
 
 from homeassistant.components.select import SelectEntity
 from homeassistant.const import EntityCategory
@@ -8,7 +8,7 @@ from homeassistant.helpers.dispatcher import async_dispatcher_connect
 from homeassistant.helpers.entity import DeviceInfo
 
 from .catalog import display_name
-from .const import CONF_PERSON, NONE, SLOTS
+from .const import CONF_PERSON, DOMAIN, NONE, SLOTS
 
 
 async def async_setup_entry(hass, entry, async_add_entities):
@@ -27,7 +27,11 @@ class RadarSelect(SelectEntity):
         self._attr_translation_key = key
         self._attr_device_info = DeviceInfo(
             connections=coordinator.device.connections,
-            identifiers=coordinator.device.identifiers,
+            identifiers={(DOMAIN, coordinator.device.id)},
+            name=f"{coordinator.device.name_by_user or coordinator.device.name or 'Radar'} Configuración",
+            manufacturer="micasadomotica",
+            model="Radar configuration",
+            via_device_id=coordinator.device.id,
         )
 
     async def async_added_to_hass(self):
